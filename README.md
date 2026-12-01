@@ -1,4 +1,4 @@
-<h1>Hi, I'm Malia! <br/><a href="https://github.com/TheRealMalia">SOC Analyst</a>
+<h1>Hi, I'm Malia! <br/><a href="https://github.com/TheRealMalia">SOC Analyst | IAM Analyst | IT Support</a>
 
   Cybersecurity | Security Operations | Threat Detection
 
