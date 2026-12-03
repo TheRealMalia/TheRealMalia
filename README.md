@@ -1,6 +1,5 @@
-<h1>Hi, I'm Malia! <br/><a href="https://github.com/TheRealMalia">SOC Analyst | IAM Analyst | IT Support</a>
+<h1>Hi, I'm Malia! <br/><a href="https://github.com/TheRealMalia">SOC Analyst , IAM Analyst , IT Support</a>
 
-  Cybersecurity | Security Operations | Threat Detection
 
 <h2> Resume </h2>
 
@@ -29,6 +28,7 @@
 - [Introduction to Cybersecurity](https://www.credly.com/badges/dab2ec23-6e64-4eb8-b8b6-96a2365b4580/public_url)
 - [IT Customer Support Basics](https://www.credly.com/badges/9ed0090b-7055-49ea-884c-41e0e16ffae9/public_url)
 - [Networking Basics](https://www.credly.com/badges/586a7b75-8f7c-419e-a2b9-00689bfbd2a4/public_url)
+- CompTIA Security+ (SY0-701) - In Progress
 
 
 <h2>Connect with me:</h2>
