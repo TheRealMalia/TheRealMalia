@@ -6,7 +6,7 @@
 
 - <b>Coming Soon</b>
 
-<h2>SOC Projects:</h2>
+<h2>Projects:</h2>
 
 - [IT Helpdesk Lab – Spiceworks Cloud Help Desk](https://github.com/TheRealMalia/IT-Helpdesk-Lab-Spiceworks-Cloud-Help-Desk)
   
