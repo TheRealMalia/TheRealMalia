@@ -8,7 +8,7 @@
 <h2>Cybersecurity Projects:</h2>
 
 - [IT Helpdesk Lab – Spiceworks Cloud Help Desk](https://github.com/TheRealMalia/IT-Helpdesk-Lab-Spiceworks-Cloud-Help-Desk)
-- [JML Workflow and Gap Analysis](https://github.com/TheRealMalia/IT-Helpdesk-Lab-Spiceworks-Cloud-Help-Desk)
+- [JML Workflow and Gap Analysis](https://github.com/TheRealMalia/JML-Workflow-and-Gap-Analysis/blob/main/README.md)
   
 - <b>Failed Login Investigation</b>
 - <b>Phishing Email Analysis</b>
