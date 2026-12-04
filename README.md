@@ -9,7 +9,9 @@
 
 - [IT Helpdesk Lab – Spiceworks Cloud Help Desk](https://github.com/TheRealMalia/IT-Helpdesk-Lab-Spiceworks-Cloud-Help-Desk)
 - [JML Workflow and Gap Analysis](https://github.com/TheRealMalia/Joiner-Mover-Leaver-JML-Workflow-and-Gap-Analysis/tree/main)
-  
+
+<h2>Upcoming Projects:</h2>
+
 - <b>Failed Login Investigation</b>
 - <b>Phishing Email Analysis</b>
 - <b>Brute-Force Attack Investigation</b>
@@ -20,6 +22,9 @@
 
 - <b>Security Fundamentals</b>
 - <b>Networking Fundamentals</b>
+- <b>Identity and Access Management (IAM)</b>
+- <b>Access Control (RBAC, Least Privilege)</b>
+- <b>Authentication (MFA, SSO)</b>
 - <b>Log Analysis</b>
 - <b>Threat Identification</b>
 - <b>Incident Response</b>
