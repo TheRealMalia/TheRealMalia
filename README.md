@@ -9,6 +9,7 @@
 
 - [IT Helpdesk Lab – Spiceworks Cloud Help Desk](https://github.com/TheRealMalia/IT-Helpdesk-Lab-Spiceworks-Cloud-Help-Desk)
 - [JML Workflow and Gap Analysis](https://github.com/TheRealMalia/Joiner-Mover-Leaver-JML-Workflow-and-Gap-Analysis/tree/main)
+- [Microsoft-Entra-ID-IAM-Lab](https://github.com/TheRealMalia/Microsoft-Entra-ID-IAM-Lab/tree/main)
 
 <h2>Upcoming Projects:</h2>
 
